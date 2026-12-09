@@ -1,0 +1,19 @@
+{
+  "name": "cleankart-checkpoint",
+  "version": "1.0.0",
+  "description": "Iterative refactoring of a messy shopping cart, with the Strategy, Observer and Builder patterns",
+  "main": "iterations/5-builder/index.js",
+  "scripts": {
+    "start": "node iterations/5-builder/index.js",
+    "messy": "node iterations/0-messy/cart.js",
+    "check": "node scripts/check-behavior.js",
+    "lint": "eslint iterations/5-builder scripts",
+    "lint:messy": "eslint iterations/0-messy"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
+  }
+}
